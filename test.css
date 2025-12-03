@@ -1,0 +1,87 @@
+/* 这是一个测试CSS文件 */
+
+body {
+    font-family: "Arial", sans-serif;
+    margin: 0px;
+    padding: 0px;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header {
+    background-color: #ff0000;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #00ff00;
+    color: #000000;
+    text-decoration: none;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background-color: #0000ff;
+    color: #ffffff;
+}
+
+.calc-example {
+    width: calc(100% - 40px);
+    height: calc(50vh + 100px);
+    margin: calc(10px + 5%) calc(20px - 10%);
+    padding: calc(5px * 2) calc(10px / 2);
+}
+
+.optimize-examples {
+    font-size: 0.8em;
+    line-height: 1.5;
+    margin: 0.5em 0;
+    padding: 0.5em;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+
+.zero-units {
+    margin: 0px 0em 0%;
+    padding: 0px;
+    border: 0px solid #000000;
+}
+
+.hex-colors {
+    color: #ff0000;
+    background-color: #ffffff;
+    border-color: #cccccc;
+    /* 可简写的颜色 */
+    color: #aabbcc;
+    background-color: #112233;
+    border-color: #ffffff;
+}
+
+.multiline-comment {
+    /* 这是一个
+       多行注释 */
+    padding: 10px;
+    margin: 10px;
+}
+
+.single-quote {
+    font-family: 'Courier New', monospace;
+    content: '这是一个包含空格的字符串';
+}
+
+.double-quote {
+    font-family: "Times New Roman", serif;
+    content: "这是另一个包含空格的字符串";
+}
